@@ -1,4 +1,8 @@
 # labortary_management_system
+# MEMBERS 
+# Mohammad Shayan Raza (2023F-BCS-309)
+# Abdul Wasay (2023F-BCS-071)
+# Muheeb Hussnain Zaidi (2023F-BCS-065)
 
 
 # SWEM Laboratory Portal
